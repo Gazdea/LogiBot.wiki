@@ -2,4 +2,5 @@ V01
 ![image](https://github.com/user-attachments/assets/547e1b21-536b-4805-a9f5-31ad63af4c95)
 
 работа на V2
+https://www.plantuml.com/plantuml/duml/SoWkIImgAStDuNBAJrBGjLDmpCbCJbMmKiX8pSd9vt98pKi1IW80
 //www.plantuml.com/plantuml/dpng/JOzBIiH048RtTOeYcrdb2ZBW0Jn3qrF6u3YHxfwL2252Le8BbuAY9uZ6a60qkSBVDx820QLf-l4_-6hhWt7XUBMdlPm73WMxFBi8lCkTs90N1o9ZG-4umIicVAA95JgCyJvXu_dKYL6LwDhOIvE9sjuMMNSRIpJuJl6EALQiqJ4-C5wqPTIV6bzwQp4ndfV56pnfwWE3fXvZ6UymOzuaV4Dyz6ADbvMXNoZmeyQEjQX4kpvxXQlr7FxGvCnbT4kqSdAQdlmJQ2k7dSx-2m00
